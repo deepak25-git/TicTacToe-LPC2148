@@ -1,0 +1,50 @@
+# Compiled object files
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.axf
+
+# Executables
+*.exe
+*.out
+
+# Dependency files
+*.d
+*.dep
+
+# Keil uVision specific
+*.bak
+*.uvopt
+*.uvoptx
+*.uvgui.*
+*.plg
+*.lnp
+*.mpj
+
+# Proteus temporary files
+*.tmp
+*.log
+*.dxf
+
+# Debug files
+*.map
+*.lst
+*.tdt
+*.tdx
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE config
+.vscode/
+.idea/
+
+# Build folders
+build/
+Debug/
+Release/
+out/
